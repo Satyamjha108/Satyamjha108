@@ -30,6 +30,7 @@ Building **Interactive Web Engines**, **TypeScript 3D Games**, **Full-Stack Reac
 
 | Project | Description | Stack | Live Demo |
 | :--- | :--- | :--- | :--- |
+| [**Local RAG Study Assistant**](https://github.com/Satyamjha108/local-rag-study-assistant) | Privacy-first RAG REST API for indexing and querying study notes with local embeddings & Ollama | Python, FastAPI, Ollama, Pytest, Docker | [API Docs](https://github.com/Satyamjha108/local-rag-study-assistant#local-development) |
 | [**Sandip University ERP**](https://github.com/Satyamjha108/sandip-university-erp) | Role-based Student & Faculty ERP portal with SGPA/CGPA What-If simulator, attendance forecasting & print-ready documents | React 19, Vite, Node.js, MongoDB | [Live Demo](https://sandip-university-erp-portal.netlify.app) |
 | [**Zwinkit**](https://github.com/Satyamjha108/zwinkit) | Campus delivery & print-on-demand platform with Student & Shopkeeper apps | Node.js, Express, MongoDB, Netlify, Android | [Live Demo](https://zwinkit-sandip.netlify.app/) |
 | [**Garuda Max (Bharat Sniper)**](https://github.com/Satyamjha108/bharat-sniper) | 3D third-person tactical sniper & action shooter across Indian city arenas | TypeScript, Three.js, Vite, Capacitor | [Live Demo](https://satyamjha108.github.io/bharat-sniper/) |
