@@ -9,6 +9,9 @@
 </div>
 
 <p align="center">
+  <a href="mailto:Satyamjha8424@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
+  </a>
   <a href="https://www.linkedin.com/in/satyamkumarjhha/">
     <img src="https://img.shields.io/badge/LinkedIn-satyamkumarjhha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -156,6 +159,10 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Satyamjha108/Satyamjha108/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</p>
+
+<p align="center">
+  <strong>Get in Touch:</strong> Open to <strong>AI/ML Engineering</strong> &amp; <strong>Applied AI</strong> internships or full-time roles — reach out via <a href="mailto:Satyamjha8424@gmail.com">Satyamjha8424@gmail.com</a> or <a href="https://www.linkedin.com/in/satyamkumarjhha/">LinkedIn</a>.
 </p>
 
 <div align="center">
