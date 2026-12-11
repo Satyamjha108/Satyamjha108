@@ -47,8 +47,8 @@ Focused on **AI/ML Engineering**, **Applied NLP/RAG**, **Computer Vision**, and 
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Satyamjha108&show_icons=true&theme=tokyonight&hide_border=true" alt="Satyam Kumar GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Satyamjha108&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://raw.githubusercontent.com/Satyamjha108/Satyamjha108/output/stats.svg" alt="Satyam Kumar GitHub Stats" height="165" />
+  <img src="https://raw.githubusercontent.com/Satyamjha108/Satyamjha108/output/top-langs.svg" alt="Top Languages" height="165" />
 </p>
 
 <p align="center">
