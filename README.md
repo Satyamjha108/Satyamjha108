@@ -65,6 +65,20 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/LLM%20Security-Guardrails%20%2B%20Cache-EF4444?style=flat-square" alt="LLM Security" />
+      <h3><a href="https://github.com/Satyamjha108/llm-guardrails-gateway">LLM Guardrails Gateway</a></h3>
+      <p>OpenAI-compatible <code>/v1/chat/completions</code> gateway with PII redaction, prompt-injection defense (HTTP 400), semantic cache &amp; Prometheus <code>/metrics</code>.</p>
+      <p><strong>Key Metric:</strong> <strong>100% PII &amp; Injection Block</strong> · <strong>0.938 ms</strong> cache hit (<strong>0.048 ms</strong> P50 overhead).</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/ML%20Infra-Micro--Batching%20%2B%20DLQ-10B981?style=flat-square" alt="ML Infra" />
+      <h3><a href="https://github.com/Satyamjha108/distributed-ml-inference-worker">Distributed ML Inference Worker</a></h3>
+      <p>Async FastAPI + Redis job queue with dynamic micro-batching (<code>size=16, 25ms</code>), exponential backoff retries &amp; Dead-Letter Queue recovery.</p>
+      <p><strong>Key Metric:</strong> <strong>11,941.6 req/s</strong> (~7.4x vs sequential) · <strong>38.02 MB</strong> peak RAM.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/Agentic%20AI-LangGraph%20%2B%20Docker-6366F1?style=flat-square" alt="Agentic AI" />
       <h3><a href="https://github.com/Satyamjha108/multi-agent-code-sandbox">Multi-Agent Code Sandbox</a></h3>
       <p>Autonomous Planner → Coder → Verifier loop with isolated execution, <code>stderr</code> self-correction, FastAPI SSE streaming &amp; React 19 trace UI.</p>
