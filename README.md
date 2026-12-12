@@ -18,8 +18,11 @@
   <a href="https://github.com/Satyamjha108?tab=followers">
     <img src="https://img.shields.io/github/followers/Satyamjha108?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub Followers" />
   </a>
+  <a href="https://satyamjha108.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Liquid%20Glass%20Site-6366F1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Liquid Glass Portfolio" />
+  </a>
   <a href="https://satyamjha108.github.io/sandip-university-erp/">
-    <img src="https://img.shields.io/badge/Portfolio-Live%20ERP%20Demo-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Portfolio Demo" />
+    <img src="https://img.shields.io/badge/Live%20Demo-Sandip%20ERP-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Portfolio Demo" />
   </a>
   <a href="https://www.linkedin.com/in/satyamkumarjhha/">
     <img src="https://img.shields.io/badge/Status-Open%20to%20AI%2FML%20Roles-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to AI/ML Internships & Roles" />
