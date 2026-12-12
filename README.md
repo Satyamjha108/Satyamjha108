@@ -111,7 +111,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/Applied%20AI-Civic%20Tech%20RAG-10B981?style=flat-square" alt="Civic Tech RAG" />
-      <h3><a href="https://github.com/Satyamjha108/bharat-civic-scheme-rag">Bharat Civic Scheme RAG</a> · <a href="https://huggingface.co/spaces/Satyamjha108/bharat-civic-scheme-rag">Live Demo</a></h3>
+      <h3><a href="https://github.com/Satyamjha108/bharat-civic-scheme-rag">Bharat Civic Scheme RAG</a> · <a href="https://satyamjha108.github.io/bharat-civic-scheme-rag/">Live Demo</a></h3>
       <p>Grounded Hybrid RAG assistant for Indian students &amp; citizens to check scheme eligibility, required documents &amp; application workflows.</p>
       <p><strong>Key Metric:</strong> <strong>1.00 Recall@1</strong> · <strong>0.54 ms</strong> avg query latency with Pydantic structured outputs.</p>
     </td>
