@@ -130,7 +130,27 @@
       <p><strong>Key Metric:</strong> <strong>0.958 Test ROC-AUC</strong> · <strong>0.972 PR-AUC</strong> with automated Matplotlib diagnostic charts.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/Portfolio-15%2B%20AI%20%26%20Full--Stack%20Repos-6366F1?style=flat-square" alt="Portfolio" />
+      <img src="https://img.shields.io/badge/GraphRAG-NetworkX%20%2B%20RRF-06B6D4?style=flat-square" alt="GraphRAG" />
+      <h3><a href="https://github.com/Satyamjha108/nexus-graph-rag">Nexus GraphRAG</a></h3>
+      <p>Entity-aware Knowledge Graph + Hybrid Vector RAG with NetworkX k-hop traversal, Neo4j Cypher export &amp; FastAPI.</p>
+      <p><strong>Key Metric:</strong> <strong>1.000 Recall@2</strong> · <strong>0.424 ms</strong> avg latency (<strong>0.014 MB</strong> peak RAM).</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Streaming%20ML-PSI%20%2B%20ADWIN-8B5CF6?style=flat-square" alt="Streaming ML" />
+      <h3><a href="https://github.com/Satyamjha108/streamguard-ml">StreamGuard ML</a></h3>
+      <p>Online anomaly detection engine with sub-10ms scoring, PSI/ADWIN concept drift monitoring &amp; automated retraining.</p>
+      <p><strong>Key Metric:</strong> <strong>0.369 ms P50 / 0.394 ms P95</strong> · auto-retrain on drift (<strong>0.064 MB</strong> RAM).</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Edge%20CV-INT8%20Quantization-F59E0B?style=flat-square" alt="Edge CV" />
+      <h3><a href="https://github.com/Satyamjha108/edge-vision-telemetry">Edge Vision Telemetry</a></h3>
+      <p>FP32 vs. INT8 quantized edge vision pipeline with hardware tensor profiling and FastAPI WebSocket bounding-box streaming.</p>
+      <p><strong>Key Metric:</strong> <strong>250.3 FPS</strong> (<strong>3.995 ms</strong> avg) · <strong>75% tensor RAM cut</strong> (192 KB INT8).</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Portfolio-20%2B%20AI%20%26%20Full--Stack%20Repos-6366F1?style=flat-square" alt="Portfolio" />
       <h3><a href="https://github.com/Satyamjha108?tab=repositories">Explore All Repositories</a></h3>
       <p>Every AI/ML repository includes reproducible <code>scripts/benchmark.py</code> suites, architecture diagrams, MIT licenses &amp; green GitHub Actions CI.</p>
     </td>
