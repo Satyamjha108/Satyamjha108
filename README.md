@@ -18,8 +18,8 @@
   <a href="https://github.com/Satyamjha108?tab=followers">
     <img src="https://img.shields.io/github/followers/Satyamjha108?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub Followers" />
   </a>
-  <a href="https://sandip-university-erp-portal.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-Live%20ERP%20Demo-0EA5E9?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Portfolio Demo" />
+  <a href="https://satyamjha108.github.io/sandip-university-erp/">
+    <img src="https://img.shields.io/badge/Portfolio-Live%20ERP%20Demo-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Portfolio Demo" />
   </a>
   <a href="https://www.linkedin.com/in/satyamkumarjhha/">
     <img src="https://img.shields.io/badge/Status-Open%20to%20AI%2FML%20Roles-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to AI/ML Internships & Roles" />
@@ -101,22 +101,35 @@
     <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/RAG%20%26%20NLP-Hybrid%20RRF-0EA5E9?style=flat-square" alt="RAG & NLP" />
       <h3><a href="https://github.com/Satyamjha108/local-rag-study-assistant">Local RAG Study Assistant</a></h3>
-      <p>Privacy-first study assistant combining dense embeddings + BM25Plus via Reciprocal Rank Fusion, Ollama synthesis &amp; Streamlit UI.</p>
-      <p><strong>Key Metric:</strong> <strong>Hybrid Dense + BM25 RRF</strong> with automated faithfulness &amp; recall benchmarks.</p>
+      <p>Privacy-first study assistant with <strong>.pdf/.md/.txt</strong> ingestion, Hybrid RRF retrieval, grounded page-level citations, Streamlit UI &amp; Docker Compose.</p>
+      <p><strong>Key Metric:</strong> <strong>1.00 Context Recall@K</strong> · <strong>2.84 ms</strong> avg hybrid latency (<strong>2.08 MB</strong> peak RAM).</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Applied%20AI-Civic%20Tech%20RAG-10B981?style=flat-square" alt="Civic Tech RAG" />
+      <h3><a href="https://github.com/Satyamjha108/bharat-civic-scheme-rag">Bharat Civic Scheme RAG</a></h3>
+      <p>Grounded Hybrid RAG assistant for Indian students &amp; citizens to check scheme eligibility, required documents &amp; application workflows.</p>
+      <p><strong>Key Metric:</strong> <strong>1.00 Recall@1</strong> · <strong>0.54 ms</strong> avg query latency with Pydantic structured outputs.</p>
+    </td>
+    <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/Computer%20Vision-ONNX%20Runtime-F59E0B?style=flat-square" alt="Computer Vision" />
       <h3><a href="https://github.com/Satyamjha108/vision-defect-inspector">Vision Defect Inspector</a></h3>
       <p>Surface defect detection REST service accepting image uploads and returning bounding-box JSON + annotated PNGs with Docker &amp; eval notebook.</p>
-      <p><strong>Key Capability:</strong> <strong>ONNX Runtime Real-Time Inference</strong> + Z-score CV fallback.</p>
+      <p><strong>Key Capability:</strong> <strong>100% Synthetic Accuracy</strong> · <strong>1.95 ms</strong> avg latency (<strong>1.16 MB</strong> peak RAM).</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/MLOps%20CLI-Scikit--Learn-8B5CF6?style=flat-square" alt="MLOps CLI" />
       <h3><a href="https://github.com/Satyamjha108/ml-experiment-tracker-cli">ML Experiment Tracker CLI</a></h3>
       <p>Typer CLI automating tabular preprocessing, <code>StratifiedKFold</code> + <code>GridSearchCV</code> tuning across LogisticRegression, RandomForest &amp; GradientBoosting.</p>
-      <p><strong>Key Capability:</strong> <strong>Automated ROC-PR Reports</strong> &amp; Matplotlib diagnostic charts.</p>
+      <p><strong>Key Metric:</strong> <strong>0.958 Test ROC-AUC</strong> · <strong>0.972 PR-AUC</strong> with automated Matplotlib diagnostic charts.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Portfolio-15%2B%20AI%20%26%20Full--Stack%20Repos-6366F1?style=flat-square" alt="Portfolio" />
+      <h3><a href="https://github.com/Satyamjha108?tab=repositories">Explore All Repositories</a></h3>
+      <p>Every AI/ML repository includes reproducible <code>scripts/benchmark.py</code> suites, architecture diagrams, MIT licenses &amp; green GitHub Actions CI.</p>
     </td>
   </tr>
 </table>
@@ -127,12 +140,12 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/Full--Stack-React%2019%20%2B%20Vite-0EA5E9?style=flat-square" alt="Full-Stack" />
-      <h3><a href="https://github.com/Satyamjha108/sandip-university-erp">Sandip University ERP</a> · <a href="https://sandip-university-erp-portal.netlify.app">Live Demo</a></h3>
+      <h3><a href="https://github.com/Satyamjha108/sandip-university-erp">Sandip University ERP</a> · <a href="https://satyamjha108.github.io/sandip-university-erp/">Live Demo</a></h3>
       <p>Role-based Student &amp; Faculty ERP with <strong>SGPA/CGPA What-If simulator</strong>, 75% attendance forecasting, <code>⌘K</code> palette &amp; print-ready PDFs.</p>
     </td>
     <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/Full--Stack-Node.js%20%2B%20MongoDB-10B981?style=flat-square" alt="Full-Stack" />
-      <h3><a href="https://github.com/Satyamjha108/zwinkit">Zwinkit Campus Platform</a> · <a href="https://zwinkit-sandip.netlify.app/">Live Demo</a></h3>
+      <h3><a href="https://github.com/Satyamjha108/zwinkit">Zwinkit Campus Platform</a> · <a href="https://satyamjha108.github.io/zwinkit/">Live Demo</a></h3>
       <p>Campus delivery &amp; print-on-demand platform with <strong>Student &amp; Shopkeeper PWAs</strong>, Netlify serverless sync &amp; Android APKs.</p>
     </td>
   </tr>
