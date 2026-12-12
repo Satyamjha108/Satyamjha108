@@ -146,7 +146,7 @@
     <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/Full--Stack-Node.js%20%2B%20MongoDB-10B981?style=flat-square" alt="Full-Stack" />
       <h3><a href="https://github.com/Satyamjha108/zwinkit">Zwinkit Campus Platform</a> · <a href="https://satyamjha108.github.io/zwinkit/">Live Demo</a></h3>
-      <p>Campus delivery &amp; print-on-demand platform with <strong>Student &amp; Shopkeeper PWAs</strong>, Netlify serverless sync &amp; Android APKs.</p>
+      <p>Campus delivery &amp; print-on-demand platform with <strong>Student &amp; Shopkeeper PWAs</strong>, GitHub Pages hosting, Node.js/MongoDB sync &amp; Android APKs.</p>
     </td>
   </tr>
   <tr>
