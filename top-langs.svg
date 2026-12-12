@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="165" viewBox="0 0 420 165">
+  <rect width="420" height="165" rx="10" fill="#1a1b27"/>
+  <text x="24" y="34" fill="#70a5fd" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700">Most Used Languages</text>
+  <rect x="24.0" y="50" width="113.3" height="10" rx="2" fill="#F1E05A"/>
+  <rect x="137.3" y="50" width="80.7" height="10" rx="2" fill="#E34C26"/>
+  <rect x="218.0" y="50" width="64.3" height="10" rx="2" fill="#3178C6"/>
+  <rect x="282.3" y="50" width="61.4" height="10" rx="2" fill="#3572A5"/>
+  <rect x="343.7" y="50" width="43.2" height="10" rx="2" fill="#563D7C"/>
+  <rect x="386.9" y="50" width="3.6" height="10" rx="2" fill="#B07219"/>
+  <circle cx="29" cy="84" r="5" fill="#F1E05A"/>
+  <text x="40" y="88" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">JavaScript (30.5%)</text>
+  <circle cx="219" cy="84" r="5" fill="#E34C26"/>
+  <text x="230" y="88" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">HTML (21.7%)</text>
+  <circle cx="29" cy="110" r="5" fill="#3178C6"/>
+  <text x="40" y="114" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">TypeScript (17.3%)</text>
+  <circle cx="219" cy="110" r="5" fill="#3572A5"/>
+  <text x="230" y="114" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Python (16.5%)</text>
+  <circle cx="29" cy="136" r="5" fill="#563D7C"/>
+  <text x="40" y="140" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">CSS (11.6%)</text>
+  <circle cx="219" cy="136" r="5" fill="#B07219"/>
+  <text x="230" y="140" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Java (1.0%)</text>
+</svg>

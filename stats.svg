@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="165" viewBox="0 0 420 165">
+  <rect width="420" height="165" rx="10" fill="#1a1b27"/>
+  <text x="24" y="34" fill="#70a5fd" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700">Satyamjha108 — GitHub Stats</text>
+  <text x="24" y="64" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Public Repositories</text>
+  <text x="396" y="64" text-anchor="end" fill="#38bdae" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700">24</text>
+  <text x="24" y="90" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Total Stars Earned</text>
+  <text x="396" y="90" text-anchor="end" fill="#38bdae" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700">0</text>
+  <text x="24" y="116" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Total Forks</text>
+  <text x="396" y="116" text-anchor="end" fill="#38bdae" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700">0</text>
+  <text x="24" y="142" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Followers</text>
+  <text x="396" y="142" text-anchor="end" fill="#38bdae" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700">0</text>
+</svg>
