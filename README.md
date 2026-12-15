@@ -200,6 +200,38 @@
 
 ---
 
+## Open-Source Contributions
+
+<table>
+  <tr>
+    <th>Repository</th>
+    <th>Contribution</th>
+    <th>Status &amp; Impact</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/BerriAI/litellm"><strong>BerriAI/litellm</strong></a></td>
+    <td><a href="https://github.com/BerriAI/litellm/pull/58464"><strong>PR #58464</strong></a> — Honor top-level <code>require_approval</code> in MCP chat completions, fail fast on invalid values (400), and strip from upstream payloads</td>
+    <td><code>Reviewer Approved</code> · 114/114 tests passing</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/traceloop/openllmetry"><strong>traceloop/openllmetry</strong></a></td>
+    <td><a href="https://github.com/traceloop/openllmetry/pull/4855"><strong>PR #4855</strong></a> — Record OpenAI Agents <code>gen_ai</code> token &amp; duration metrics, separate request/response models, and clear span state on shutdown</td>
+    <td><code>Open · Checks Green</code> · 66/66 tests passing</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/traceloop/openllmetry"><strong>traceloop/openllmetry</strong></a></td>
+    <td><a href="https://github.com/traceloop/openllmetry/pull/4856"><strong>PR #4856</strong></a> — Handle tool-only Ollama streaming chunks with missing/<code>null</code> content without interrupting streams</td>
+    <td><code>Open · Checks Green</code> · 42/42 tests passing</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/openai/openai-python"><strong>openai/openai-python</strong></a></td>
+    <td><a href="https://github.com/openai/openai-python/issues/4400#issuecomment-7651643729"><strong>Issue #4400</strong></a> — Delegated <code>close()</code>/<code>__exit__</code> to <code>_raw_stream</code> &amp; exposed <code>ResponseStream.response</code> (<a href="https://github.com/Satyamjha108/openai-python/tree/fix/streaming-helpers-raw-stream-delegation">fork branch</a>)</td>
+    <td><code>Verified by OTel Maintainer</code> · 55/55 tests passing</td>
+  </tr>
+</table>
+
+---
+
 ## GitHub Analytics
 
 <p align="center">
