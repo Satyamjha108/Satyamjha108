@@ -83,3 +83,5 @@ First-year **B.Tech Artificial Intelligence & Machine Learning** student at **Sa
 | :--- | :--- |
 | **AI / LLM Systems** | `Ollama` · `PyTorch` · `PEFT / LoRA` · `GGUF Quantization` · `LangGraph` · `Hybrid RAG (BM25 + Dense)` · `Pydantic` |
 | **MLOps & Edge Vision** | `ONNX Runtime (INT8/FP32)` · `OpenCV` · `ADWIN / PSI Drift Detection` · `OpenTelemetry` · `Prometheus` |
+| **Backend & Infra** | `Python 3.11+` · `FastAPI` · `WebSockets / SSE` · `Docker` · `Redis` · `PostgreSQL` · `SQLite` |
+| **Frontend & Interactive** | `TypeScript` · `React 19` · `Vite` · `Tailwind CSS` · `Three.js` · `WebGL / Canvas` |
