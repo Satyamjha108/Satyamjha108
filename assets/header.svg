@@ -1,0 +1,46 @@
+<svg width="1000" height="210" viewBox="0 0 1000 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="210" rx="14" fill="#09090B" stroke="#27272A" stroke-width="1.5"/>
+  <!-- macOS Terminal Top Bar -->
+  <path d="M1 14C1 6.8203 6.8203 1 14 1H986C993.18 1 999 6.8203 999 14V38H1V14Z" fill="#111114"/>
+  <line x1="1" y1="38.5" x2="999" y2="38.5" stroke="#27272A"/>
+  <circle cx="24" cy="20" r="5.5" fill="#EF4444"/>
+  <circle cx="42" cy="20" r="5.5" fill="#F59E0B"/>
+  <circle cx="60" cy="20" r="5.5" fill="#10B981"/>
+  <text x="500" y="24" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">
+    satyam@m5-air:~/systems
+  </text>
+
+  <!-- Terminal Body -->
+  <text x="32" y="76" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">❯</text>
+  <text x="52" y="76" fill="#FAFAFA" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700">
+    Satyam Kumar
+  </text>
+  <text x="32" y="108" fill="#A1A1AA" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15">
+    B.Tech AI &amp; ML @ Sandip University · Local-First AI Systems, Autonomous Sandboxes &amp; Edge MLOps
+  </text>
+
+  <!-- Key Metrics Row -->
+  <rect x="32" y="132" width="165" height="32" rx="7" fill="#111114" stroke="#27272A"/>
+  <text x="114" y="152" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">
+    14.2ms INT8
+  </text>
+
+  <rect x="210" y="132" width="175" height="32" rx="7" fill="#111114" stroke="#27272A"/>
+  <text x="297" y="152" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">
+    94.8% RRF Precision
+  </text>
+
+  <rect x="398" y="132" width="185" height="32" rx="7" fill="#111114" stroke="#27272A"/>
+  <text x="490" y="152" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">
+    175ms Sandbox Boot
+  </text>
+
+  <rect x="596" y="132" width="195" height="32" rx="7" fill="#111114" stroke="#27272A"/>
+  <text x="693" y="152" text-anchor="middle" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">
+    2 Upstream OSS PRs
+  </text>
+
+  <text x="32" y="190" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">
+    PORTFOLIO: satyamjha108.github.io  ·  NODE: NASHIK-IN (Apple Silicon 16GB)
+  </text>
+</svg>
