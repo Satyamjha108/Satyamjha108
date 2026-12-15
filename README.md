@@ -52,8 +52,9 @@ flowchart LR
 
 ### Open-Source Contributions
 
-- **[BerriAI/litellm (`PR #58464`)](https://github.com/BerriAI/litellm/pull/58464)** — Fixed top-level `require_approval` propagation in MCP chat completions handler.
-- **[traceloop/openllmetry (`PR #4855`)](https://github.com/traceloop/openllmetry/pull/4855)** — Recorded token usage and duration metrics from OpenAI Agents span-end hooks.
+- **[BerriAI/litellm (`PR #58464` · Open)](https://github.com/BerriAI/litellm/pull/58464)** — Propagates top-level `require_approval` in MCP chat completions handler.
+- **[traceloop/openllmetry (`PR #4855` · Open)](https://github.com/traceloop/openllmetry/pull/4855)** — Records token usage and duration metrics from OpenAI Agents span-end hooks.
+- **[traceloop/openllmetry (`PR #4856` · Open)](https://github.com/traceloop/openllmetry/pull/4856)** — Handles tool-only chunks with missing or null content in Ollama chat streams.
 
 ---
 
