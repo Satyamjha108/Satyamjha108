@@ -1,0 +1,36 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050507" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="55%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 40) scale(260 150)">
+      <stop stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#050507" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 190) scale(280 160)">
+      <stop stop-color="#10B981" stop-opacity="0.2" />
+      <stop offset="1" stop-color="#050507" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="240" rx="18" fill="url(#bg)" />
+  <rect width="1200" height="240" rx="18" fill="url(#glow1)" />
+  <rect width="1200" height="240" rx="18" fill="url(#glow2)" />
+  <rect x="1" y="1" width="1198" height="238" rx="17" stroke="rgba(255,255,255,0.10)" />
+
+  <circle cx="96" cy="120" r="36" fill="#0F172A" stroke="url(#accent)" stroke-width="2.5" />
+  <text x="96" y="128" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">SK</text>
+
+  <text x="156" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="800">Satyam Kumar</text>
+  <text x="156" y="138" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">
+    AI Systems · Distributed Inference · Applied ML &amp; Edge MLOps
+  </text>
+  <rect x="156" y="158" width="520" height="3" rx="1.5" fill="url(#accent)" />
+</svg>
