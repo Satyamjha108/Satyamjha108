@@ -17,6 +17,7 @@
 
 | Project | Description | Live App | Stack |
 | :--- | :--- | :--- | :--- |
+| **[Phone Link for Mac](https://github.com/Satyamjha108/phone-link-mac)** | Native macOS + Android continuity suite over local Wi-Fi: notifications, 22 FPS screen mirroring & touch control, two-way call audio, SMS inbox, and File Explorer. | [Launch Site ↗](https://satyamjha108.github.io/phone-link-mac/) | `SwiftUI` · `Kotlin` · `Network.framework` · `AVAudioEngine` |
 | **[CampusOS](https://github.com/Satyamjha108/campus-os)** | Unified AI campus platform with student ERP, 75% attendance bunk planner, Zwinkit commerce/print queue, hostel gate-pass, and Hybrid RAG syllabus & scholarship engine. | [Launch App ↗](https://satyamjha108.github.io/campus-os/) | `React 19` · `TypeScript` · `FastAPI` · `Ollama` · `Docker` |
 | **[Sentinel DevOps Agent](https://github.com/Satyamjha108/sentinel-devops-agent)** | Autonomous LangGraph PR reviewer with regex/entropy secret redaction, prompt-injection firewall, and ephemeral Docker verification sandboxes. | [Launch App ↗](https://satyamjha108.github.io/sentinel-devops-agent/) | `LangGraph` · `FastAPI` · `Docker SDK` · `OpenTelemetry` |
 | **[Edge Vision MLOps](https://github.com/Satyamjha108/edge-vision-mlops)** | Real-time INT8 ONNX computer vision pipeline with FP32 vs. INT8 latency telemetry, ADWIN/PSI concept-drift detection, and automated LoRA retraining. | [Launch App ↗](https://satyamjha108.github.io/edge-vision-mlops/) | `ONNX Runtime` · `OpenCV` · `WebSockets` · `PyTorch` |
@@ -62,7 +63,7 @@ flowchart LR
 
 - **AI & LLM Systems:** `Ollama` · `PyTorch` · `PEFT / LoRA` · `GGUF Quantization` · `LangGraph` · `Hybrid RAG (BM25 + Dense RRF)` · `Pydantic`
 - **MLOps & Vision:** `ONNX Runtime (INT8/FP32)` · `OpenCV` · `ADWIN / PSI Drift Detection` · `OpenTelemetry` · `Prometheus`
-- **Backend & Web:** `Python 3.11+` · `FastAPI` · `WebSockets / SSE` · `Docker` · `TypeScript` · `React 19` · `Tailwind CSS`
+- **Backend, Native & Web:** `SwiftUI` · `Kotlin` · `Python 3.11+` · `FastAPI` · `WebSockets / SSE` · `Docker` · `TypeScript` · `React 19` · `Tailwind CSS`
 
 ---
 
