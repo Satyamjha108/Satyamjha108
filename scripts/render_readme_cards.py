@@ -252,7 +252,7 @@ def render_hero(theme_name, t, portrait_lines):
 
 <!-- Terminal signature footer -->
 <g class="fu" style="animation-delay:0.4s">
-  <text x="40" y="290" fill="{t['muted']}" font-family="{MONO}" font-size="11">❯ satyam@m5-air:~/systems  ·  Nashik, IN  ·  satyamjha108.github.io</text>
+  <text x="40" y="290" fill="{t['muted']}" font-family="{MONO}" font-size="11">❯ satyam@m5-air:~/systems  ·  Nashik, IN  ·  satyamkumar.me</text>
 </g>
 
 <!-- Glowing ASCII portrait panel -->

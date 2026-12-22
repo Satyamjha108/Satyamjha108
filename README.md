@@ -3,8 +3,8 @@
      Dual-theme: automatically switches between GitHub Dark Mode and Light Mode via <picture>.
      Spacing is baked into the SVGs, so keep rows on one line with no spaces between cards. -->
 <div align="center">
-<a href="https://satyamjha108.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/hero-dark.svg" /><img src="./cards/hero-light.svg" width="100%" alt="Satyam Kumar — Local-First AI & Native Systems" /></picture></a><br>
-<a href="https://github.com/pulls?q=is%3Apr+author%3ASatyamjha108"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/kpi-oss-dark.svg" /><img src="./cards/kpi-oss-light.svg" width="33.333%" alt="6 open upstream OSS pull requests" /></picture></a><a href="https://github.com/Satyamjha108/phone-link-mac"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/kpi-seo-dark.svg" /><img src="./cards/kpi-seo-light.svg" width="33.333%" alt="Phone Link for Mac #1 SEO" /></picture></a><a href="https://satyamjha108.github.io/#lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/kpi-lab-dark.svg" /><img src="./cards/kpi-lab-light.svg" width="33.333%" alt="Local AI Lab 14.2ms INT8" /></picture></a><br>
+<a href="https://satyamkumar.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/hero-dark.svg" /><img src="./cards/hero-light.svg" width="100%" alt="Satyam Kumar — Local-First AI & Native Systems" /></picture></a><br>
+<a href="https://github.com/pulls?q=is%3Apr+author%3ASatyamjha108"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/kpi-oss-dark.svg" /><img src="./cards/kpi-oss-light.svg" width="33.333%" alt="6 open upstream OSS pull requests" /></picture></a><a href="https://github.com/Satyamjha108/phone-link-mac"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/kpi-seo-dark.svg" /><img src="./cards/kpi-seo-light.svg" width="33.333%" alt="Phone Link for Mac #1 SEO" /></picture></a><a href="https://satyamkumar.me/#lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/kpi-lab-dark.svg" /><img src="./cards/kpi-lab-light.svg" width="33.333%" alt="Local AI Lab 14.2ms INT8" /></picture></a><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/heatmap-dark.svg" /><img src="./cards/heatmap-light.svg" width="100%" alt="Contribution telemetry heatmap refreshed daily" /></picture><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/activity-dark.svg" /><img src="./cards/activity-light.svg" width="100%" alt="12-month contribution velocity and streaks" /></picture><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-systems-dark.svg" /><img src="./cards/title-systems-light.svg" width="100%" alt="Flagship Systems" /></picture><br>
@@ -17,8 +17,8 @@
 
 <p align="center">
   <samp>
-    <a href="https://satyamjha108.github.io">portfolio</a> ·
-    <a href="https://satyamjha108.github.io/phone-link-mac/">phone-link-mac</a> ·
+    <a href="https://satyamkumar.me">portfolio</a> ·
+    <a href="https://satyamkumar.me/phone-link-mac/">phone-link-mac</a> ·
     <a href="https://github.com/Satyamjha108/homebrew-tap">homebrew-tap</a> ·
     <a href="https://linkedin.com/in/satyamkumarjhha">linkedin</a> ·
     <a href="https://instagram.com/satyam_jhha_">instagram</a> ·
