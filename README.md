@@ -8,6 +8,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/heatmap-dark.svg" /><img src="./cards/heatmap-light.svg" width="100%" alt="Contribution telemetry heatmap refreshed daily" /></picture><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/activity-dark.svg" /><img src="./cards/activity-light.svg" width="100%" alt="12-month contribution velocity and streaks" /></picture><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-systems-dark.svg" /><img src="./cards/title-systems-light.svg" width="100%" alt="Flagship Systems" /></picture><br>
+<a href="https://github.com/Satyamjha108/tare-mac"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/repo-tare-dark.svg" /><img src="./cards/repo-tare-light.svg" width="100%" alt="Tare Suite — Offline Storage Cleaner for macOS, iPhone & Android" /></picture></a><br>
 <a href="https://github.com/Satyamjha108/phone-link-mac"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/repo-phone-link-dark.svg" /><img src="./cards/repo-phone-link-light.svg" width="50%" alt="Phone Link for Mac" /></picture></a><a href="https://github.com/Satyamjha108/campus-os"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/repo-campus-os-dark.svg" /><img src="./cards/repo-campus-os-light.svg" width="50%" alt="CampusOS" /></picture></a><br>
 <a href="https://github.com/Satyamjha108/sentinel-devops-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/repo-sentinel-dark.svg" /><img src="./cards/repo-sentinel-light.svg" width="50%" alt="Sentinel DevOps Agent" /></picture></a><a href="https://github.com/Satyamjha108/edge-vision-mlops"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/repo-edge-vision-dark.svg" /><img src="./cards/repo-edge-vision-light.svg" width="50%" alt="Edge Vision MLOps" /></picture></a><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-oss-dark.svg" /><img src="./cards/title-oss-light.svg" width="100%" alt="Open-Source Pull Requests" /></picture><br>
@@ -19,6 +20,7 @@
   <samp>
     <a href="https://satyamkumar.me">portfolio</a> ·
     <a href="https://satyamkumar.me/phone-link-mac/">phone-link-mac</a> ·
+    <a href="https://satyamkumar.me/tare-mac/">tare-suite</a> ·
     <a href="https://github.com/Satyamjha108/homebrew-tap">homebrew-tap</a> ·
     <a href="https://linkedin.com/in/satyamkumarjhha">linkedin</a> ·
     <a href="https://instagram.com/satyam_jhha_">instagram</a> ·
@@ -35,6 +37,7 @@ flowchart LR
   LAB --> SEN["Sentinel DevOps Agent (LangGraph + Docker Sandbox)"]
   LAB --> EDG["Edge Vision MLOps (ONNX INT8 + ADWIN/PSI)"]
   LAB --> PLM["Phone Link for Mac (SwiftUI · Kotlin · TCP 48721–48724)"]
+  LAB --> TARE["Tare Suite (macOS · iOS Pocket · Android Droid · ~70 GiB Reclaimed)"]
 ```
 
 <div align="center">

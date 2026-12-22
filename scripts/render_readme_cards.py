@@ -451,6 +451,14 @@ def render_section_title(name, theme_name, t, title, subtitle):
 
 
 def repo_visual(kind, t):
+    if kind == "tare":
+        return f"""
+<g transform="translate(4 0)">
+<circle cx="378" cy="52" r="24" fill="none" stroke="{t['border']}" stroke-width="6"/>
+<path d="M378 28 A24 24 0 1 1 356 62" fill="none" stroke="{t['emerald_soft']}" stroke-width="6" stroke-linecap="round"/>
+<rect x="369" y="49" width="18" height="5" rx="2.5" fill="{t['text']}"/>
+</g>
+"""
     if kind == "phone":
         return f"""
 <g transform="translate(4 0)">
@@ -490,6 +498,19 @@ def render_repo_cards(theme_name, t):
     h = 166
     w = COL2 - GAP / 2.0
     repos = [
+        {
+            "file": "repo-tare",
+            "title": "Tare Suite — Offline Storage Cleaner",
+            "tag": "FLAGSHIP · MACOS + IOS + ANDROID · v1.1.0 · MIT",
+            "l1": "Reclaimed ~70 GiB on Apple Silicon: Ollama duplicate GGUF blob graph auditor,",
+            "l2": "interactive DaisyDisk-style Space Lens, Tare Pocket (iPhone) & Tare Droid (Android).",
+            "chips": [("SwiftUI", 68), ("Kotlin M3", 78), ("PhotoKit", 70), ("Homebrew", 76), ("0 Telemetry", 88), ("Trash-First", 86)],
+            "accent": t["emerald"],
+            "accent_soft": t["emerald_soft"],
+            "kind": "tare",
+            "side": "full",
+            "delay": 0.6,
+        },
         {
             "file": "repo-phone-link",
             "title": "Phone Link for Mac",
@@ -545,23 +566,28 @@ def render_repo_cards(theme_name, t):
     ]
 
     for r in repos:
+        is_full = r["side"] == "full"
+        cw_card = W if is_full else w
         chips = []
         cx = 24
         for txt, cw in r["chips"]:
             chips.append(pill(cx, 122, cw, txt, t))
             cx += cw + 7
+        vis = repo_visual(r["kind"], t)
+        if is_full:
+            vis = f'<g transform="translate(420 14) scale(1.06)">{vis}</g>'
         body = f"""
-{glass_shell(f"{r['file']}_{theme_name}", w, h, t, rx=18, accent=r['accent'], sheen_delay=r['delay'])}
+{glass_shell(f"{r['file']}_{theme_name}", cw_card, h, t, rx=18, accent=r['accent'], sheen_delay=r['delay'])}
 <text x="24" y="34" fill="{r['accent_soft']}" font-family="{MONO}" font-size="9.8" font-weight="600" letter-spacing="0.7">{escape(r['tag'])}</text>
 <text x="24" y="61" fill="{t['text']}" font-family="{SANS}" font-size="21" font-weight="750" letter-spacing="-0.4">{escape(r['title'])}</text>
 <text x="24" y="86" fill="{t['sub']}" font-family="{SANS}" font-size="12.2">{escape(r['l1'])}</text>
 <text x="24" y="104" fill="{t['sub']}" font-family="{SANS}" font-size="12.2">{escape(r['l2'])}</text>
-{repo_visual(r['kind'], t)}
+{vis}
 {''.join(chips)}
 """
-        pad_l = GAP / 2.0 if r["side"] == "right" else 0.0
-        pad_r = GAP / 2.0 if r["side"] == "left" else 0.0
-        write_svg(f"{r['file']}-{theme_name}.svg", wrap_canvas(w, h, body, r["title"], left=pad_l, right=pad_r))
+        pad_l = 0.0 if is_full else (GAP / 2.0 if r["side"] == "right" else 0.0)
+        pad_r = 0.0 if is_full else (GAP / 2.0 if r["side"] == "left" else 0.0)
+        write_svg(f"{r['file']}-{theme_name}.svg", wrap_canvas(cw_card, h, body, r["title"], left=pad_l, right=pad_r))
 
 
 def render_pr_cards(theme_name, t):
