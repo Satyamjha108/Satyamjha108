@@ -1,0 +1,44 @@
+name: Update Profile Bento Art
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "assets/portrait-ascii.txt"
+      - ".github/workflows/update-profile-art.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live contributions & render animated SVG cards
+        env:
+          GH_PROFILE_USER: Satyamjha108
+        run: |
+          python3 scripts/fetch_contributions.py
+          python3 scripts/render_readme_cards.py
+
+      - name: Commit updated data & cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contributions.json cards/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh live contribution bento cards"
+            git push
+          fi

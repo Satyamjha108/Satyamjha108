@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="293.33" height="128" viewBox="0 0 293.33 128" role="img" aria-label="Local AI Lab 14.2ms INT8 p50"><title>Local AI Lab 14.2ms INT8 p50</title><style>
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes pulseDot{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes ringOut{0%{opacity:.75;transform:scale(.5)}100%{opacity:0;transform:scale(2.6)}}
+@keyframes sheen{0%{transform:translateX(-340px) skewX(-20deg)}28%,100%{transform:translateX(1180px) skewX(-20deg)}}
+@keyframes barGrow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes barSlide{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes waveDraw{0%{stroke-dashoffset:240}100%{stroke-dashoffset:0}}
+@keyframes scanY{0%{transform:translateY(0)}50%{transform:translateY(34px)}100%{transform:translateY(0)}}
+@keyframes beamFlow{0%{stroke-dashoffset:24}100%{stroke-dashoffset:0}}
+.fu{opacity:0;animation:fadeUp .65s cubic-bezier(.22,1,.36,1) both}
+.fi{opacity:0;animation:fadeIn .45s ease both}
+.pd{animation:pulseDot 2s ease-in-out infinite}
+.rg{transform-box:fill-box;transform-origin:center;animation:ringOut 2.2s ease-out infinite}
+.sh{animation:sheen 7.5s ease-in-out infinite}
+.bg{transform-box:fill-box;transform-origin:50% 100%;animation:barGrow .85s cubic-bezier(.22,1,.36,1) both}
+.bs{transform-box:fill-box;transform-origin:0% 50%;animation:barSlide .9s cubic-bezier(.22,1,.36,1) both}
+.wd{stroke-dasharray:240;animation:waveDraw 2.2s ease-in-out infinite alternate}
+.sc{animation:scanY 2.8s ease-in-out infinite}
+.bf{stroke-dasharray:5 4;animation:beamFlow 1.1s linear infinite}
+@media (prefers-reduced-motion: reduce){
+  .fu,.fi,.pd,.rg,.sh,.bg,.bs,.wd,.sc,.bf{animation:none!important;opacity:1!important;transform:none!important}
+  .sh,.rg{display:none}
+}
+</style><g transform="translate(8.00 0)">
+
+<defs>
+  <linearGradient id="k3_dark_bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#111827"/>
+    <stop offset="100%" stop-color="#070b12"/>
+  </linearGradient>
+  <linearGradient id="k3_dark_rim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="rgba(255,255,255,0.28)" stop-opacity="0.7"/>
+    <stop offset="35%" stop-color="rgba(255,255,255,0.14)" stop-opacity="0.3"/>
+    <stop offset="100%" stop-color="rgba(255,255,255,0.14)" stop-opacity="0.1"/>
+  </linearGradient>
+  <radialGradient id="k3_dark_glow" cx="12%" cy="0%" r="72%">
+    <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24"/>
+    <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="k3_dark_clip"><rect width="285.3333333333333" height="116" rx="18"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="284.3333333333333" height="115" rx="18" fill="url(#k3_dark_bg)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="284.3333333333333" height="115" rx="18" fill="url(#k3_dark_glow)"/>
+
+<g clip-path="url(#k3_dark_clip)">
+  <rect class="sh" style="animation-delay:3.6s" x="0" y="0" width="90" height="116" fill="rgba(255,255,255,0.09)"/>
+</g>
+<line x1="18" y1="1.2" x2="267.3333333333333" y2="1.2" stroke="rgba(255,255,255,0.28)" stroke-opacity="0.48" stroke-width="1"/>
+
+<rect x="20" y="23" width="8" height="8" rx="4" fill="#8b5cf6"/>
+<text x="35" y="31.5" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.8">LOCAL AI LAB (16GB)</text>
+<text x="22" y="71" fill="#c4b5fd" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1">14.2ms</text>
+<rect x="166" y="48" width="96" height="6" rx="3" fill="rgba(148,163,184,0.24)"/>
+<rect class="bs" style="animation-delay:.2s" x="166" y="48" width="78" height="6" rx="3" fill="#10b981"/>
+<rect x="166" y="61" width="96" height="6" rx="3" fill="rgba(148,163,184,0.24)"/>
+<rect class="bs" style="animation-delay:.35s" x="166" y="61" width="90" height="6" rx="3" fill="#38bdf8"/>
+<rect x="166" y="74" width="96" height="6" rx="3" fill="rgba(148,163,184,0.24)"/>
+<rect class="bs" style="animation-delay:.5s" x="166" y="74" width="64" height="6" rx="3" fill="#8b5cf6"/>
+<text x="22" y="95" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.4">INT8 p50 · 94.8% RRF · 175ms boot</text>
+</g></svg>

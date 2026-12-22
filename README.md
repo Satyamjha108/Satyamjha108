@@ -1,72 +1,44 @@
+<!-- Every card is a self-contained animated Liquid Glass SVG rendered by scripts/render_readme_cards.py
+     and refreshed daily by .github/workflows/update-profile-art.yml.
+     Dual-theme: automatically switches between GitHub Dark Mode and Light Mode via <picture>.
+     Spacing is baked into the SVGs, so keep rows on one line with no spaces between cards. -->
 <div align="center">
-  <a href="https://satyamjha108.github.io">
-    <img src="./assets/header.svg" alt="Satyam Kumar — Local-First AI Systems & Edge MLOps" width="100%" />
-  </a>
-
-  <p>
-    <a href="https://satyamjha108.github.io">Portfolio</a> ·
-    <a href="https://linkedin.com/in/satyamkumarjhha">LinkedIn</a> ·
-    <a href="https://instagram.com/satyam_jhha_">Instagram</a> ·
-    <a href="https://github.com/Satyamjha108?tab=repositories">GitHub Repositories</a>
-  </p>
+<a href="https://satyamjha108.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/hero-dark.svg" /><img src="./cards/hero-light.svg" width="100%" alt="Satyam Kumar — Local-First AI & Native Systems" /></picture></a><br>
+<a href="https://github.com/pulls?q=is%3Apr+author%3ASatyamjha108"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/kpi-oss-dark.svg" /><img src="./cards/kpi-oss-light.svg" width="33.333%" alt="6 open upstream OSS pull requests" /></picture></a><a href="https://github.com/Satyamjha108/phone-link-mac"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/kpi-seo-dark.svg" /><img src="./cards/kpi-seo-light.svg" width="33.333%" alt="Phone Link for Mac #1 SEO" /></picture></a><a href="https://satyamjha108.github.io/#lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/kpi-lab-dark.svg" /><img src="./cards/kpi-lab-light.svg" width="33.333%" alt="Local AI Lab 14.2ms INT8" /></picture></a><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/heatmap-dark.svg" /><img src="./cards/heatmap-light.svg" width="100%" alt="Contribution telemetry heatmap refreshed daily" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/activity-dark.svg" /><img src="./cards/activity-light.svg" width="100%" alt="12-month contribution velocity and streaks" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-systems-dark.svg" /><img src="./cards/title-systems-light.svg" width="100%" alt="Flagship Systems" /></picture><br>
+<a href="https://github.com/Satyamjha108/phone-link-mac"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/repo-phone-link-dark.svg" /><img src="./cards/repo-phone-link-light.svg" width="50%" alt="Phone Link for Mac" /></picture></a><a href="https://github.com/Satyamjha108/campus-os"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/repo-campus-os-dark.svg" /><img src="./cards/repo-campus-os-light.svg" width="50%" alt="CampusOS" /></picture></a><br>
+<a href="https://github.com/Satyamjha108/sentinel-devops-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/repo-sentinel-dark.svg" /><img src="./cards/repo-sentinel-light.svg" width="50%" alt="Sentinel DevOps Agent" /></picture></a><a href="https://github.com/Satyamjha108/edge-vision-mlops"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/repo-edge-vision-dark.svg" /><img src="./cards/repo-edge-vision-light.svg" width="50%" alt="Edge Vision MLOps" /></picture></a><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-oss-dark.svg" /><img src="./cards/title-oss-light.svg" width="100%" alt="Open-Source Pull Requests" /></picture><br>
+<a href="https://github.com/BerriAI/litellm/pull/58464"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/pr-litellm-58464-dark.svg" /><img src="./cards/pr-litellm-58464-light.svg" width="50%" alt="BerriAI/litellm PR #58464" /></picture></a><a href="https://github.com/traceloop/openllmetry/pull/4957"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/pr-openllmetry-4957-dark.svg" /><img src="./cards/pr-openllmetry-4957-light.svg" width="50%" alt="traceloop/openllmetry PR #4957" /></picture></a><br>
+<a href="https://github.com/traceloop/openllmetry/pull/4855"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/pr-openllmetry-4855-dark.svg" /><img src="./cards/pr-openllmetry-4855-light.svg" width="50%" alt="traceloop/openllmetry PR #4855" /></picture></a><a href="https://github.com/traceloop/openllmetry/pull/4856"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/pr-openllmetry-4856-dark.svg" /><img src="./cards/pr-openllmetry-4856-light.svg" width="50%" alt="traceloop/openllmetry PR #4856" /></picture></a>
 </div>
 
----
-
-### Flagship Systems
-
-| Project | Description | Live App | Stack |
-| :--- | :--- | :--- | :--- |
-| **[Phone Link for Mac](https://github.com/Satyamjha108/phone-link-mac)** | Native macOS + Android continuity suite over local Wi-Fi: notifications, 22 FPS screen mirroring & touch control, two-way call audio, SMS inbox, and File Explorer. | [Launch Site ↗](https://satyamjha108.github.io/phone-link-mac/) | `SwiftUI` · `Kotlin` · `Network.framework` · `AVAudioEngine` |
-| **[CampusOS](https://github.com/Satyamjha108/campus-os)** | Unified AI campus platform with student ERP, 75% attendance bunk planner, Zwinkit commerce/print queue, hostel gate-pass, and Hybrid RAG syllabus & scholarship engine. | [Launch App ↗](https://satyamjha108.github.io/campus-os/) | `React 19` · `TypeScript` · `FastAPI` · `Ollama` · `Docker` |
-| **[Sentinel DevOps Agent](https://github.com/Satyamjha108/sentinel-devops-agent)** | Autonomous LangGraph PR reviewer with regex/entropy secret redaction, prompt-injection firewall, and ephemeral Docker verification sandboxes. | [Launch App ↗](https://satyamjha108.github.io/sentinel-devops-agent/) | `LangGraph` · `FastAPI` · `Docker SDK` · `OpenTelemetry` |
-| **[Edge Vision MLOps](https://github.com/Satyamjha108/edge-vision-mlops)** | Real-time INT8 ONNX computer vision pipeline with FP32 vs. INT8 latency telemetry, ADWIN/PSI concept-drift detection, and automated LoRA retraining. | [Launch App ↗](https://satyamjha108.github.io/edge-vision-mlops/) | `ONNX Runtime` · `OpenCV` · `WebSockets` · `PyTorch` |
+<p align="center">
+  <samp>
+    <a href="https://satyamjha108.github.io">portfolio</a> ·
+    <a href="https://satyamjha108.github.io/phone-link-mac/">phone-link-mac</a> ·
+    <a href="https://github.com/Satyamjha108/homebrew-tap">homebrew-tap</a> ·
+    <a href="https://linkedin.com/in/satyamkumarjhha">linkedin</a> ·
+    <a href="https://instagram.com/satyam_jhha_">instagram</a> ·
+    <a href="mailto:Satyamjha8424@gmail.com">email</a>
+  </samp>
+</p>
 
 <details>
-<summary><strong>▶ Click to Inspect System Architectures (Mermaid Flow)</strong></summary>
+<summary><samp>▸ inspect architecture flow &amp; live contribution snake</samp></summary>
 
 ```mermaid
 flowchart LR
   LAB["Apple Silicon 16GB Local AI Lab"] --> COS["CampusOS (Hybrid BM25 + Dense RRF)"]
   LAB --> SEN["Sentinel DevOps Agent (LangGraph + Docker Sandbox)"]
   LAB --> EDG["Edge Vision MLOps (ONNX INT8 + ADWIN/PSI)"]
-  COS --> OLL["Ollama Q4_K_M / MLX"]
-  SEN --> OLL
-  SEN --> DOC["network_disabled=True Container"]
-  EDG --> RET["Automated LoRA Retrain + INT8 Export"]
+  LAB --> PLM["Phone Link for Mac (SwiftUI · Kotlin · TCP 48721–48724)"]
 ```
-
-</details>
-
-<details>
-<summary><strong>▶ Click to View Apple Silicon Quantization &amp; Latency Benchmarks</strong></summary>
-
-| Workload | Runtime / Precision | Memory Footprint | Measured Latency / Throughput |
-| :--- | :--- | :--- | :--- |
-| **CampusOS Hybrid RAG** | `Ollama Q4_K_M` + BM25 RRF | `5.4 GB` weights · `1.8 GB` KV | `94.8%` RRF Precision · `18.4 ms` retrieval |
-| **Sentinel Docker Sandbox** | `sentinel-sandbox:py311` (`512MB` cap) | `4.8 GB` coder · `1.4 GB` runtime | `175 ms` cold start · `100%` secret redaction |
-| **Edge Vision Inference** | `ONNX Runtime INT8` vs `FP32` | `-75%` tensor memory vs FP32 | `14.2 ms` INT8 p50 (`70 FPS`) vs `38.6 ms` FP32 |
-
-</details>
-
----
-
-### Open-Source Contributions
-
-- **[BerriAI/litellm (`PR #58464` · Open)](https://github.com/BerriAI/litellm/pull/58464)** — Propagates top-level `require_approval` in MCP chat completions handler.
-- **[traceloop/openllmetry (`PR #4855` · Open)](https://github.com/traceloop/openllmetry/pull/4855)** — Records token usage and duration metrics from OpenAI Agents span-end hooks.
-- **[traceloop/openllmetry (`PR #4856` · Open)](https://github.com/traceloop/openllmetry/pull/4856)** — Handles tool-only chunks with missing or null content in Ollama chat streams.
-
----
-
-### Technical Stack
-
-- **AI & LLM Systems:** `Ollama` · `PyTorch` · `PEFT / LoRA` · `GGUF Quantization` · `LangGraph` · `Hybrid RAG (BM25 + Dense RRF)` · `Pydantic`
-- **MLOps & Vision:** `ONNX Runtime (INT8/FP32)` · `OpenCV` · `ADWIN / PSI Drift Detection` · `OpenTelemetry` · `Prometheus`
-- **Backend, Native & Web:** `SwiftUI` · `Kotlin` · `Python 3.11+` · `FastAPI` · `WebSockets / SSE` · `Docker` · `TypeScript` · `React 19` · `Tailwind CSS`
-
----
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Satyamjha108/Satyamjha108/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
 </div>
+
+</details>
