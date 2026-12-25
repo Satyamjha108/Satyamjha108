@@ -23,6 +23,7 @@
     <a href="https://satyamkumar.me/phone-link-mac/">phone-link-mac</a> ·
     <a href="https://satyamkumar.me/tare-mac/">tare-suite</a> ·
     <a href="https://github.com/Satyamjha108/homebrew-tap">homebrew-tap</a> ·
+    <a href="https://x.com/Satyam_jhha">x</a> ·
     <a href="https://linkedin.com/in/satyamkumarjhha">linkedin</a> ·
     <a href="https://instagram.com/satyam_jhha_">instagram</a> ·
     <a href="mailto:Satyamjha8424@gmail.com">email</a>
