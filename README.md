@@ -35,7 +35,7 @@
 | Project | Stack | What it solves | Install / Link |
 | :--- | :--- | :--- | :--- |
 | [**Tare Suite**](https://github.com/Satyamjha108/tare-mac) | SwiftUI, CLI, Kotlin | Offline, Trash-first macOS / iOS / Android storage cleaner — catches Ollama duplicate manifests, LM Studio `.internal` bloat, and orphaned emulators | `brew install --cask Satyamjha108/tap/tare` · [Website](https://satyamkumar.me/tare-mac/) |
-| [**Phone Link for Mac**](https://github.com/Satyamjha108/phone-link-mac) | SwiftUI, Kotlin | Local Wi-Fi Android-to-macOS continuity: notifications, ~22 FPS screen mirroring, calls, SMS, and file sync with zero cloud | `brew install --cask Satyamjha108/tap/phone-link-mac` · [Website](https://satyamkumar.me/phone-link-mac/) |
+| [**Phone Link for Mac**](https://github.com/Satyamjha108/phone-link-mac) | SwiftUI, Kotlin, Rust | **v2.0.0**: Local Wi-Fi Android-to-macOS continuity, CSPRNG PIN auth, `SecureChannel v2` + X25519, experimental HFP 1.7 call mode, zero cloud | `brew install --cask Satyamjha108/tap/phone-link-mac` · [Website](https://satyamkumar.me/phone-link-mac/) |
 | [**CampusOS**](https://github.com/Satyamjha108/campus-os) | TypeScript, Python | Hybrid BM25 + dense RRF retrieval system for university workflows | [Website](https://satyamkumar.me/campus-os/) |
 | [**Sentinel DevOps Agent**](https://github.com/Satyamjha108/sentinel-devops-agent) | Python, LangGraph, Docker | Autonomous DevOps agent with sandboxed execution | [Website](https://satyamkumar.me/sentinel-devops-agent/) |
 | [**Edge Vision MLOps**](https://github.com/Satyamjha108/edge-vision-mlops) | Python, ONNX INT8 | Quantized edge CV pipeline with ADWIN/PSI drift monitoring | [Website](https://satyamkumar.me/edge-vision-mlops/) |
