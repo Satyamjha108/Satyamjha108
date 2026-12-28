@@ -274,10 +274,10 @@ def render_kpi_tiles(theme_name, t):
 <circle class="rg" cx="28" cy="28" r="4" fill="{t['emerald']}"/>
 <circle class="pd" cx="28" cy="28" r="3.6" fill="{t['emerald']}"/>
 <text x="40" y="31.5" fill="{t['muted']}" font-family="{MONO}" font-size="10.2" font-weight="600" letter-spacing="0.8">UPSTREAM OSS PRS</text>
-<text x="22" y="71" fill="{t['emerald_soft']}" font-family="{SANS}" font-size="34" font-weight="800" letter-spacing="-1">6 Open</text>
-<text x="22" y="95" fill="{t['sub']}" font-family="{MONO}" font-size="10.4">litellm (Approved) · openllmetry ×3</text>
+<text x="22" y="71" fill="{t['emerald_soft']}" font-family="{SANS}" font-size="34" font-weight="800" letter-spacing="-1">8 Open</text>
+<text x="22" y="95" fill="{t['sub']}" font-family="{MONO}" font-size="10.4">litellm · openllmetry ×3 · lists ×4</text>
 """
-    write_svg(f"kpi-oss-{theme_name}.svg", wrap_canvas(w, h, b1, "6 open upstream pull requests", right=GAP * 2 / 3.0))
+    write_svg(f"kpi-oss-{theme_name}.svg", wrap_canvas(w, h, b1, "8 open upstream pull requests", right=GAP * 2 / 3.0))
 
     # Tile 2: #1 Google SEO
     b2 = f"""
