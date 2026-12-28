@@ -1,4 +1,4 @@
-<!-- Every card is a self-contained animated Liquid Glass SVG rendered by scripts/render_readme_cards.py
+<!-- Every card is a self-contained animated dual-theme SVG rendered by scripts/render_readme_cards.py
      and refreshed daily by .github/workflows/update-profile-art.yml.
      Dual-theme: automatically switches between GitHub Dark Mode and Light Mode via <picture>.
      Spacing is baked into the SVGs, so keep rows on one line with no spaces between cards. -->
@@ -38,7 +38,7 @@
 
 | Project | Stack | What it solves | Install / Link |
 | :--- | :--- | :--- | :--- |
-| [**Tare Suite**](https://github.com/Satyamjha108/tare-mac) | SwiftUI, CLI, Kotlin | Offline, Trash-first macOS / iOS / Android storage cleaner — catches Ollama duplicate manifests, LM Studio `.internal` bloat, and orphaned emulators | `brew install --cask Satyamjha108/tap/tare` · [Website](https://satyamkumar.me/tare-mac/) |
+| [**Tare Suite**](https://github.com/Satyamjha108/tare-mac) | SwiftUI, CLI, Kotlin | **v1.1.0**: Offline, Trash-first macOS / iOS / Android storage cleaner — catches Ollama duplicate manifests, LM Studio `.internal` bloat, and orphaned emulators | `brew install --cask Satyamjha108/tap/tare` · [Website](https://satyamkumar.me/tare-mac/) |
 | [**Phone Link for Mac**](https://github.com/Satyamjha108/phone-link-mac) | SwiftUI, Kotlin, Rust | **v2.0.0**: Local Wi-Fi Android-to-macOS continuity, CSPRNG PIN auth, `SecureChannel v2` + X25519, experimental HFP 1.7 call mode, zero cloud | `brew install --cask Satyamjha108/tap/phone-link-mac` · [Website](https://satyamkumar.me/phone-link-mac/) |
 | [**MacLink Hotspot**](https://github.com/Satyamjha108/maclink-hotspot) | C, Kotlin, SwiftUI, AWDL | **v1.3.0**: 5-mode wireless &amp; USB internet bridge between Apple Silicon macOS (`awdl0`) and rooted Android (`owl0`, KernelSU) with RAM-only `tmpfs` safety | [Release v1.3.0](https://github.com/Satyamjha108/maclink-hotspot/releases/latest) · [Website](https://satyamkumar.me/maclink-hotspot/) |
 | [**CampusOS**](https://github.com/Satyamjha108/campus-os) | TypeScript, Python | Hybrid BM25 + dense RRF retrieval system for university workflows | [Website](https://satyamkumar.me/campus-os/) |
