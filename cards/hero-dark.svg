@@ -71,22 +71,22 @@
 
 <!-- Live status badge -->
 <g class="fu" style="animation-delay:0.05s">
-  <rect x="38" y="34" width="268" height="28" rx="14" fill="rgba(255,255,255,0.06)" stroke="#10b981" stroke-opacity="0.45"/>
+  <rect x="38" y="34" width="296" height="28" rx="14" fill="rgba(255,255,255,0.06)" stroke="#10b981" stroke-opacity="0.45"/>
   <circle class="rg" cx="56" cy="48" r="4" fill="#10b981"/>
   <circle class="pd" cx="56" cy="48" r="3.6" fill="#10b981"/>
-  <text x="69" y="51.8" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.6" font-weight="600" letter-spacing="0.4">OPEN TO AI/ML &amp; SYSTEMS ROLES</text>
+  <text x="69" y="51.8" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.4" font-weight="600" letter-spacing="0.4">OPEN TO INTERNSHIPS &amp; HACKATHONS</text>
 </g>
 
 <!-- Editorial sweeping gradient name -->
 <g class="fu" style="animation-delay:0.14s">
   <text x="38" y="124" fill="url(#hero_dark_name)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.6">Satyam Kumar</text>
-  <text x="40" y="156" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500">B.Tech AI &amp; ML @ Sandip University · Local-First AI &amp; Native Systems</text>
+  <text x="40" y="156" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500">AI-First Developer · B.Tech AI &amp; ML @ Sandip University (2026–2030)</text>
 </g>
 
 <!-- Crisp summary lines -->
 <g class="fu" style="animation-delay:0.24s">
-  <text x="40" y="192" fill="#f8fafc" fill-opacity="0.88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">Building zero-cloud macOS + Android continuity tools, LangGraph PR sandboxes,</text>
-  <text x="40" y="213" fill="#f8fafc" fill-opacity="0.88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">and INT8 quantized edge vision pipelines on Apple Silicon (16GB Unified).</text>
+  <text x="40" y="192" fill="#f8fafc" fill-opacity="0.88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">Using AI and technology to better myself and the people around me.</text>
+  <text x="40" y="213" fill="#f8fafc" fill-opacity="0.88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">Creator of Phone Link for Mac, Tare Suite, and MacLink Hotspot.</text>
 </g>
 
 <!-- Focus chips -->

@@ -224,22 +224,22 @@ def render_hero(theme_name, t, portrait_lines):
 
 <!-- Live status badge -->
 <g class="fu" style="animation-delay:0.05s">
-  <rect x="38" y="34" width="268" height="28" rx="14" fill="{t['chip_bg']}" stroke="{t['emerald']}" stroke-opacity="0.45"/>
+  <rect x="38" y="34" width="296" height="28" rx="14" fill="{t['chip_bg']}" stroke="{t['emerald']}" stroke-opacity="0.45"/>
   <circle class="rg" cx="56" cy="48" r="4" fill="{t['emerald']}"/>
   <circle class="pd" cx="56" cy="48" r="3.6" fill="{t['emerald']}"/>
-  <text x="69" y="51.8" fill="{t['emerald_soft']}" font-family="{MONO}" font-size="10.6" font-weight="600" letter-spacing="0.4">OPEN TO AI/ML &amp; SYSTEMS ROLES</text>
+  <text x="69" y="51.8" fill="{t['emerald_soft']}" font-family="{MONO}" font-size="10.4" font-weight="600" letter-spacing="0.4">OPEN TO INTERNSHIPS &amp; HACKATHONS</text>
 </g>
 
 <!-- Editorial sweeping gradient name -->
 <g class="fu" style="animation-delay:0.14s">
   <text x="38" y="124" fill="url(#{gid}_name)" font-family="{SANS}" font-size="52" font-weight="800" letter-spacing="-1.6">Satyam Kumar</text>
-  <text x="40" y="156" fill="{t['sub']}" font-family="{SANS}" font-size="14.2" font-weight="500">B.Tech AI &amp; ML @ Sandip University · Local-First AI &amp; Native Systems</text>
+  <text x="40" y="156" fill="{t['sub']}" font-family="{SANS}" font-size="14.2" font-weight="500">AI-First Developer · B.Tech AI &amp; ML @ Sandip University (2026–2030)</text>
 </g>
 
 <!-- Crisp summary lines -->
 <g class="fu" style="animation-delay:0.24s">
-  <text x="40" y="192" fill="{t['text']}" fill-opacity="0.88" font-family="{SANS}" font-size="14">Building zero-cloud macOS + Android continuity tools, LangGraph PR sandboxes,</text>
-  <text x="40" y="213" fill="{t['text']}" fill-opacity="0.88" font-family="{SANS}" font-size="14">and INT8 quantized edge vision pipelines on Apple Silicon (16GB Unified).</text>
+  <text x="40" y="192" fill="{t['text']}" fill-opacity="0.88" font-family="{SANS}" font-size="14">Using AI and technology to better myself and the people around me.</text>
+  <text x="40" y="213" fill="{t['text']}" fill-opacity="0.88" font-family="{SANS}" font-size="14">Creator of Phone Link for Mac, Tare Suite, and MacLink Hotspot.</text>
 </g>
 
 <!-- Focus chips -->
@@ -285,7 +285,7 @@ def render_kpi_tiles(theme_name, t):
 <rect x="20" y="23" width="8" height="8" rx="2" fill="{t['cyan']}"/>
 <text x="35" y="31.5" fill="{t['muted']}" font-family="{MONO}" font-size="10.2" font-weight="600" letter-spacing="0.8">PHONE LINK FOR MAC</text>
 <text x="22" y="71" fill="{t['cyan_soft']}" font-family="{SANS}" font-size="34" font-weight="800" letter-spacing="-1">#1 SEO</text>
-<text x="22" y="95" fill="{t['sub']}" font-family="{MONO}" font-size="10.4">brew cask · releaseszn · ★4</text>
+<text x="22" y="95" fill="{t['sub']}" font-family="{MONO}" font-size="10.4">brew cask · v2.0.0 releases · ★4</text>
 """
     write_svg(
         f"kpi-seo-{theme_name}.svg",
@@ -469,6 +469,15 @@ def repo_visual(kind, t):
 <circle class="pd" cx="405" cy="64" r="1.5" fill="{t['emerald_soft']}"/>
 </g>
 """
+    if kind == "awdl":
+        return f"""
+<g transform="translate(4 0)">
+<rect x="336" y="34" width="24" height="36" rx="4" fill="none" stroke="{t['amber_soft']}" stroke-width="1.6"/>
+<line class="bf" x1="360" y1="52" x2="394" y2="52" stroke="{t['emerald_soft']}" stroke-width="2"/>
+<rect x="394" y="28" width="24" height="48" rx="4" fill="none" stroke="{t['amber_soft']}" stroke-width="1.6"/>
+<circle class="pd" cx="377" cy="52" r="2.2" fill="{t['amber_soft']}"/>
+</g>
+"""
     if kind == "rag":
         return f"""
 <g transform="translate(4 0)">
@@ -500,23 +509,36 @@ def render_repo_cards(theme_name, t):
     repos = [
         {
             "file": "repo-tare",
-            "title": "Tare Suite — Offline Storage Cleaner",
-            "tag": "FLAGSHIP · MACOS + IOS + ANDROID · v1.1.0 · MIT",
-            "l1": "Reclaimed ~70 GiB on Apple Silicon: Ollama duplicate GGUF blob graph auditor,",
-            "l2": "interactive DaisyDisk-style Space Lens, Tare Pocket (iPhone) & Tare Droid (Android).",
-            "chips": [("SwiftUI", 68), ("Kotlin M3", 78), ("PhotoKit", 70), ("Homebrew", 76), ("0 Telemetry", 88), ("Trash-First", 86)],
+            "title": "Tare Suite — Offline Cleaner",
+            "tag": "MACOS + IOS + ANDROID · v1.1.0 · MIT",
+            "l1": "Reclaimed ~70 GiB on Apple Silicon: Ollama",
+            "l2": "duplicate auditor, Space Lens & mobile apps.",
+            "chips": [("SwiftUI", 68), ("Kotlin M3", 78), ("Homebrew", 76), ("0 Telemetry", 88)],
             "accent": t["emerald"],
             "accent_soft": t["emerald_soft"],
             "kind": "tare",
-            "side": "full",
+            "side": "left",
             "delay": 0.6,
+        },
+        {
+            "file": "repo-maclink",
+            "title": "MacLink Hotspot",
+            "tag": "MACOS + ANDROID · v1.3.0 · RAM-ONLY",
+            "l1": "5-mode wireless & USB internet bridge: 5 GHz",
+            "l2": "AWDL (awdl0 ↔ owl0), C proxy & tmpfs safety.",
+            "chips": [("C Proxy", 68), ("KernelSU", 72), ("AWDL", 54), ("Homebrew", 76)],
+            "accent": t["amber"],
+            "accent_soft": t["amber_soft"],
+            "kind": "awdl",
+            "side": "right",
+            "delay": 0.8,
         },
         {
             "file": "repo-phone-link",
             "title": "Phone Link for Mac",
-            "tag": "MACOS + ANDROID · v1.0.0 · ★4",
+            "tag": "MACOS + ANDROID · v2.0.0 · #1 SEO · ★4",
             "l1": "Zero-cloud continuity: notifications & 22 FPS",
-            "l2": "screen cast + touch, call audio & File Explorer.",
+            "l2": "screen cast + touch, call audio & PeerGuard.",
             "chips": [("SwiftUI", 68), ("Kotlin", 60), ("Homebrew", 76), ("TCP 48721–24", 104)],
             "accent": t["cyan"],
             "accent_soft": t["cyan_soft"],

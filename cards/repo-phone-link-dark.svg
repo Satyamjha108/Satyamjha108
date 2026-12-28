@@ -49,10 +49,10 @@
 </g>
 <line x1="18" y1="1.2" x2="416.0" y2="1.2" stroke="rgba(255,255,255,0.28)" stroke-opacity="0.48" stroke-width="1"/>
 
-<text x="24" y="34" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.7">MACOS + ANDROID · v1.0.0 · ★4</text>
+<text x="24" y="34" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.7">MACOS + ANDROID · v2.0.0 · #1 SEO · ★4</text>
 <text x="24" y="61" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="750" letter-spacing="-0.4">Phone Link for Mac</text>
 <text x="24" y="86" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2">Zero-cloud continuity: notifications &amp; 22 FPS</text>
-<text x="24" y="104" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2">screen cast + touch, call audio &amp; File Explorer.</text>
+<text x="24" y="104" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2">screen cast + touch, call audio &amp; PeerGuard.</text>
 
 <g transform="translate(4 0)">
 <rect x="336" y="26" width="32" height="52" rx="7" fill="none" stroke="#7dd3fc" stroke-width="1.6"/>
