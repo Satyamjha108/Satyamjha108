@@ -31,6 +31,9 @@
   </samp>
 </p>
 
+> **Native macOS + Android developer building local-first AI and privacy-focused open-source tools.**
+> Start with [Phone Link for Mac](https://github.com/Satyamjha108/phone-link-mac), [Tare Suite](https://github.com/Satyamjha108/tare-mac), or [MacLink Hotspot](https://github.com/Satyamjha108/maclink-hotspot). I am open to AI/ML, native systems, and mobile internships and hackathons.
+
 ### Featured Open-Source Projects
 
 | Project | Stack | What it solves | Install / Link |
