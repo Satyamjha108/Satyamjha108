@@ -22,6 +22,7 @@
     <a href="https://satyamkumar.me">portfolio</a> ·
     <a href="https://satyamkumar.me/phone-link-mac/">phone-link-mac</a> ·
     <a href="https://satyamkumar.me/tare-mac/">tare-suite</a> ·
+    <a href="https://satyamkumar.me/maclink-hotspot/">maclink-hotspot</a> ·
     <a href="https://github.com/Satyamjha108/homebrew-tap">homebrew-tap</a> ·
     <a href="https://x.com/Satyam_jhha">x</a> ·
     <a href="https://linkedin.com/in/satyamkumarjhha">linkedin</a> ·
@@ -36,6 +37,7 @@
 | :--- | :--- | :--- | :--- |
 | [**Tare Suite**](https://github.com/Satyamjha108/tare-mac) | SwiftUI, CLI, Kotlin | Offline, Trash-first macOS / iOS / Android storage cleaner — catches Ollama duplicate manifests, LM Studio `.internal` bloat, and orphaned emulators | `brew install --cask Satyamjha108/tap/tare` · [Website](https://satyamkumar.me/tare-mac/) |
 | [**Phone Link for Mac**](https://github.com/Satyamjha108/phone-link-mac) | SwiftUI, Kotlin, Rust | **v2.0.0**: Local Wi-Fi Android-to-macOS continuity, CSPRNG PIN auth, `SecureChannel v2` + X25519, experimental HFP 1.7 call mode, zero cloud | `brew install --cask Satyamjha108/tap/phone-link-mac` · [Website](https://satyamkumar.me/phone-link-mac/) |
+| [**MacLink Hotspot**](https://github.com/Satyamjha108/maclink-hotspot) | C, Kotlin, SwiftUI, AWDL | **v1.3.0**: 5-mode wireless &amp; USB internet bridge between Apple Silicon macOS (`awdl0`) and rooted Android (`owl0`, KernelSU) with RAM-only `tmpfs` safety | [Release v1.3.0](https://github.com/Satyamjha108/maclink-hotspot/releases/latest) · [Website](https://satyamkumar.me/maclink-hotspot/) |
 | [**CampusOS**](https://github.com/Satyamjha108/campus-os) | TypeScript, Python | Hybrid BM25 + dense RRF retrieval system for university workflows | [Website](https://satyamkumar.me/campus-os/) |
 | [**Sentinel DevOps Agent**](https://github.com/Satyamjha108/sentinel-devops-agent) | Python, LangGraph, Docker | Autonomous DevOps agent with sandboxed execution | [Website](https://satyamkumar.me/sentinel-devops-agent/) |
 | [**Edge Vision MLOps**](https://github.com/Satyamjha108/edge-vision-mlops) | Python, ONNX INT8 | Quantized edge CV pipeline with ADWIN/PSI drift monitoring | [Website](https://satyamkumar.me/edge-vision-mlops/) |
@@ -49,6 +51,7 @@ flowchart LR
   LAB --> SEN["Sentinel DevOps Agent (LangGraph + Docker Sandbox)"]
   LAB --> EDG["Edge Vision MLOps (ONNX INT8 + ADWIN/PSI)"]
   LAB --> PLM["Phone Link for Mac (SwiftUI · Kotlin · TCP 48721–48724)"]
+  LAB --> MLH["MacLink Hotspot v1.3.0 (5 GHz AWDL · C Proxy · RAM-Only)"]
   LAB --> TARE["Tare Suite (macOS · iOS Pocket · Android Droid · ~70 GiB Reclaimed)"]
 ```
 
