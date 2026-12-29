@@ -289,7 +289,7 @@ def render_kpi_tiles(theme_name, t):
 """
     write_svg(
         f"kpi-seo-{theme_name}.svg",
-        wrap_canvas(w, h, b2, "Phone Link for Mac #1 on Google for phone link mac github", left=GAP / 3.0, right=GAP / 3.0),
+        wrap_canvas(w, h, b2, "Phone Link for Mac #1 on Google for phone link mac satyam kumar and satyam", left=GAP / 3.0, right=GAP / 3.0),
     )
 
     # Tile 3: Local Lab Benchmarks
