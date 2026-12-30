@@ -22,6 +22,7 @@
     <a href="https://satyamkumar.me">portfolio</a> ·
     <a href="https://satyamkumar.me/phone-link-mac/">phone-link-mac</a> ·
     <a href="https://satyamkumar.me/tare-mac/">tare-suite</a> ·
+    <a href="https://satyamkumar.me/mac-digital-wellbeing/">mac-digital-wellbeing</a> ·
     <a href="https://satyamkumar.me/maclink-hotspot/">maclink-hotspot</a> ·
     <a href="https://github.com/Satyamjha108/homebrew-tap">homebrew-tap</a> ·
     <a href="https://x.com/Satyam_jhha">x</a> ·
@@ -31,8 +32,8 @@
   </samp>
 </p>
 
-> **Native macOS + Android developer building local-first AI and privacy-focused open-source tools.**
-> Start with [Phone Link for Mac](https://github.com/Satyamjha108/phone-link-mac), [Tare Suite](https://github.com/Satyamjha108/tare-mac), or [MacLink Hotspot](https://github.com/Satyamjha108/maclink-hotspot). I am open to AI/ML, native systems, and mobile internships and hackathons.
+> **Native macOS + Android developer building local-first AI and privacy-focused open-source tools (now also shipping in Blood `0.0.27`).**
+> Start with [Mac Digital Wellbeing](https://github.com/Satyamjha108/mac-digital-wellbeing), [Phone Link for Mac](https://github.com/Satyamjha108/phone-link-mac), [Tare Suite](https://github.com/Satyamjha108/tare-mac), or [MacLink Hotspot](https://github.com/Satyamjha108/maclink-hotspot). I am open to AI/ML, native systems, and mobile internships and hackathons.
 
 ### Featured Open-Source Projects
 
