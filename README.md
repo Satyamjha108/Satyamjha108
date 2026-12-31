@@ -39,9 +39,10 @@
 
 | Project | Stack | What it solves | Install / Link |
 | :--- | :--- | :--- | :--- |
+| [**Mac Digital Wellbeing**](https://github.com/Satyamjha108/mac-digital-wellbeing) | Swift 6, Blood `0.0.27`, WASM32 | **v0.3.0**: Liquid Glass menu bar battery &amp; screen-time monitor with exact `mWh` conservation accounting, `wellbeing` CLI, and `2.0 KB` gz WASM widget | [Repo](https://github.com/Satyamjha108/mac-digital-wellbeing) · [Website](https://satyamkumar.me/mac-digital-wellbeing/) |
 | [**Tare Suite**](https://github.com/Satyamjha108/tare-mac) | SwiftUI, CLI, Kotlin | **v1.1.0**: Offline, Trash-first macOS / iOS / Android storage cleaner — catches Ollama duplicate manifests, LM Studio `.internal` bloat, and orphaned emulators | `brew install --cask Satyamjha108/tap/tare` · [Website](https://satyamkumar.me/tare-mac/) |
-| [**Phone Link for Mac**](https://github.com/Satyamjha108/phone-link-mac) | SwiftUI, Kotlin, Rust | **v2.0.0**: Local Wi-Fi Android-to-macOS continuity, CSPRNG PIN auth, `SecureChannel v2` + X25519, experimental HFP 1.7 call mode, zero cloud | `brew install --cask Satyamjha108/tap/phone-link-mac` · [Website](https://satyamkumar.me/phone-link-mac/) |
-| [**MacLink Hotspot**](https://github.com/Satyamjha108/maclink-hotspot) | C, Kotlin, SwiftUI, AWDL | **v1.3.0**: 5-mode wireless &amp; USB internet bridge between Apple Silicon macOS (`awdl0`) and rooted Android (`owl0`, KernelSU) with RAM-only `tmpfs` safety | [Release v1.3.0](https://github.com/Satyamjha108/maclink-hotspot/releases/latest) · [Website](https://satyamkumar.me/maclink-hotspot/) |
+| [**Phone Link for Mac**](https://github.com/Satyamjha108/phone-link-mac) | SwiftUI, Kotlin, Rust | **v2.0.0**: Local Wi-Fi Android-to-macOS continuity, CSPRNG PIN auth, `SecureChannel v2` + X25519, Azure 5G WireGuard tunnel toggle, zero cloud | `brew install --cask Satyamjha108/tap/phone-link-mac` · [Website](https://satyamkumar.me/phone-link-mac/) |
+| [**MacLink Hotspot**](https://github.com/Satyamjha108/maclink-hotspot) | C, Kotlin, SwiftUI, Blood | **v1.3.0**: 5-mode Liquid Glass wireless &amp; USB internet bridge (`MacLink-3.2.dmg`, `awdl0` / `owl0`, RAM-only `tmpfs` safety, Blood FSM verifier) | [`MacLink-3.2.dmg`](https://github.com/Satyamjha108/maclink-hotspot/releases/download/v1.3.0/MacLink-3.2.dmg) · [Release](https://github.com/Satyamjha108/maclink-hotspot/releases/latest) · [Website](https://satyamkumar.me/maclink-hotspot/) |
 | [**CampusOS**](https://github.com/Satyamjha108/campus-os) | TypeScript, Python | Hybrid BM25 + dense RRF retrieval system for university workflows | [Website](https://satyamkumar.me/campus-os/) |
 | [**Sentinel DevOps Agent**](https://github.com/Satyamjha108/sentinel-devops-agent) | Python, LangGraph, Docker | Autonomous DevOps agent with sandboxed execution | [Website](https://satyamkumar.me/sentinel-devops-agent/) |
 | [**AI Systems Lab**](https://github.com/Satyamjha108/ai-systems-lab) | Python, RAG, ONNX, LangGraph | Consolidated monorepo of 11 focused experiments (GraphRAG, LLM Guardrails, Fine-Tuning, Drift Watch, Inference Worker) | [Monorepo](https://github.com/Satyamjha108/ai-systems-lab) |
@@ -55,8 +56,9 @@ flowchart LR
   LAB["Apple Silicon 16GB Local AI Lab"] --> COS["CampusOS (Hybrid BM25 + Dense RRF)"]
   LAB --> SEN["Sentinel DevOps Agent (LangGraph + Docker Sandbox)"]
   LAB --> EDG["Edge Vision MLOps (ONNX INT8 + ADWIN/PSI)"]
+  LAB --> MDW["Mac Digital Wellbeing (Swift 6 · Blood 0.0.27 · WASM32)"]
   LAB --> PLM["Phone Link for Mac (SwiftUI · Kotlin · TCP 48721–48724)"]
-  LAB --> MLH["MacLink Hotspot v1.3.0 (5 GHz AWDL · C Proxy · RAM-Only)"]
+  LAB --> MLH["MacLink Hotspot v1.3.0 (5 GHz AWDL · MacLink-3.2.dmg · RAM-Only)"]
   LAB --> TARE["Tare Suite (macOS · iOS Pocket · Android Droid · ~70 GiB Reclaimed)"]
 ```
 
