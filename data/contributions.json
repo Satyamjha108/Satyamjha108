@@ -1,28 +1,23 @@
 {
   "username": "Satyamjha108",
-  "updated_at": "2026-12-31T04:52:13Z",
-  "total": 505,
-  "active_days": 16,
+  "updated_at": "2027-01-01T05:11:02Z",
+  "total": 533,
+  "active_days": 17,
   "current_streak": {
-    "length": 4,
+    "length": 5,
     "start": "2026-12-27",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "longest_streak": {
-    "length": 4,
+    "length": 5,
     "start": "2026-12-27",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "best_day": {
     "date": "2026-12-28",
     "count": 97
   },
   "monthly": [
-    {
-      "month": "2026-01",
-      "label": "Jan",
-      "count": 0
-    },
     {
       "month": "2026-02",
       "label": "Feb",
@@ -76,7 +71,12 @@
     {
       "month": "2026-12",
       "label": "Dec",
-      "count": 505
+      "count": 533
+    },
+    {
+      "month": "2027-01",
+      "label": "Jan",
+      "count": 0
     }
   ],
   "days": [
@@ -1922,6 +1922,11 @@
     },
     {
       "date": "2026-12-31",
+      "count": 28,
+      "level": 2
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "level": 0
     }
