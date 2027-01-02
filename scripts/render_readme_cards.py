@@ -451,6 +451,20 @@ def render_section_title(name, theme_name, t, title, subtitle):
 
 
 def repo_visual(kind, t):
+    if kind == "portage":
+        return f"""
+<g fill="none" stroke="#4DB6AC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="359" y="35" width="40" height="22" rx="8" stroke="#429990"/>
+<path d="M369 35V24h20v11M375 29h8M379 57v8q0 10 10 10h15l-5-5m5 5-5 5"/>
+<path d="M389 46h-20l5-5m-5 5 5 5" stroke="{t['text']}"/>
+</g>
+"""
+    if kind == "wellbeing":
+        return f"""
+<circle cx="380" cy="52" r="27" fill="none" stroke="{t['border']}" stroke-width="5"/>
+<path d="M380 25a27 27 0 1 1-27 27" fill="none" stroke="{t['amber_soft']}" stroke-width="5" stroke-linecap="round"/>
+<path d="M380 36v16l12 6" fill="none" stroke="{t['text']}" stroke-width="3" stroke-linecap="round"/>
+"""
     if kind == "tare":
         return f"""
 <g transform="translate(4 0)">
@@ -507,6 +521,24 @@ def render_repo_cards(theme_name, t):
     h = 166
     w = COL2 - GAP / 2.0
     repos = [
+        {
+            "file": "repo-portage", "title": "Portage",
+            "tag": "MACOS + ANDROID · v0.1.0 · MIT",
+            "l1": "Browse Android photos over USB, preview",
+            "l2": "videos and copy files from the app or CLI.",
+            "chips": [("Swift 6", 68), ("C11", 48), ("libusb", 62), ("Homebrew", 76)],
+            "accent": "#429990", "accent_soft": "#4DB6AC" if theme_name == "dark" else "#257169",
+            "kind": "portage", "side": "left", "delay": 0.6,
+        },
+        {
+            "file": "repo-wellbeing", "title": "Mac Digital Wellbeing",
+            "tag": "MACOS · v0.3.0 · MENU BAR",
+            "l1": "Track screen time and battery use by app.",
+            "l2": "See how much energy remains unattributed.",
+            "chips": [("Swift 6", 68), ("Blood", 56), ("WASM32", 68), ("CLI", 48)],
+            "accent": t["amber"], "accent_soft": t["amber_soft"],
+            "kind": "wellbeing", "side": "right", "delay": 0.8,
+        },
         {
             "file": "repo-tare",
             "title": "Tare Suite — Offline Cleaner",
