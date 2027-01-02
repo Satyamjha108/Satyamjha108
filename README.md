@@ -24,6 +24,7 @@
     <a href="https://satyamkumar.me/tare-mac/">tare-suite</a> ·
     <a href="https://satyamkumar.me/mac-digital-wellbeing/">mac-digital-wellbeing</a> ·
     <a href="https://satyamkumar.me/maclink-hotspot/">maclink-hotspot</a> ·
+    <a href="https://satyamkumar.me/portage/">portage</a> ·
     <a href="https://github.com/Satyamjha108/homebrew-tap">homebrew-tap</a> ·
     <a href="https://x.com/Satyam_jhha">x</a> ·
     <a href="https://linkedin.com/in/satyamkumarjhha">linkedin</a> ·
@@ -39,6 +40,7 @@
 
 | Project | Stack | What it solves | Install / Link |
 | :--- | :--- | :--- | :--- |
+| [**Portage**](https://github.com/Satyamjha108/portage) | Swift 6, Blood, C11, libusb | **v0.1.0**: Native macOS Android MTP transfer app &amp; `portage` CLI — &gt;4 GiB streaming (`0xDC04`), `GetPartialObject64` unplug resume, and `ptpcamerad` lock detection | [Repo](https://github.com/Satyamjha108/portage) · [Website](https://satyamkumar.me/portage/) |
 | [**Mac Digital Wellbeing**](https://github.com/Satyamjha108/mac-digital-wellbeing) | Swift 6, Blood `0.0.27`, WASM32 | **v0.3.0**: Liquid Glass menu bar battery &amp; screen-time monitor with exact `mWh` conservation accounting, `wellbeing` CLI, and `2.0 KB` gz WASM widget | [Repo](https://github.com/Satyamjha108/mac-digital-wellbeing) · [Website](https://satyamkumar.me/mac-digital-wellbeing/) |
 | [**Tare Suite**](https://github.com/Satyamjha108/tare-mac) | SwiftUI, CLI, Kotlin | **v1.1.0**: Offline, Trash-first macOS / iOS / Android storage cleaner — catches Ollama duplicate manifests, LM Studio `.internal` bloat, and orphaned emulators | `brew install --cask Satyamjha108/tap/tare` · [Website](https://satyamkumar.me/tare-mac/) |
 | [**Phone Link for Mac**](https://github.com/Satyamjha108/phone-link-mac) | SwiftUI, Kotlin, Rust | **v2.0.0**: Local Wi-Fi Android-to-macOS continuity, CSPRNG PIN auth, `SecureChannel v2` + X25519, Azure 5G WireGuard tunnel toggle, zero cloud | `brew install --cask Satyamjha108/tap/phone-link-mac` · [Website](https://satyamkumar.me/phone-link-mac/) |
@@ -60,6 +62,7 @@ flowchart LR
   LAB --> PLM["Phone Link for Mac (SwiftUI · Kotlin · TCP 48721–48724)"]
   LAB --> MLH["MacLink Hotspot v1.3.0 (5 GHz AWDL · MacLink-3.2.dmg · RAM-Only)"]
   LAB --> TARE["Tare Suite (macOS · iOS Pocket · Android Droid · ~70 GiB Reclaimed)"]
+  LAB --> PORT["Portage v0.1.0 (Swift 6 · Blood · libusb-1.0 MTP)"]
 ```
 
 <div align="center">
