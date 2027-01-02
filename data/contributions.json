@@ -1,12 +1,12 @@
 {
   "username": "Satyamjha108",
-  "updated_at": "2027-01-02T04:41:38Z",
-  "total": 533,
-  "active_days": 17,
+  "updated_at": "2027-01-02T14:45:10Z",
+  "total": 555,
+  "active_days": 18,
   "current_streak": {
-    "length": 0,
-    "start": null,
-    "end": null
+    "length": 1,
+    "start": "2027-01-02",
+    "end": "2027-01-02"
   },
   "longest_streak": {
     "length": 5,
@@ -76,7 +76,7 @@
     {
       "month": "2027-01",
       "label": "Jan",
-      "count": 0
+      "count": 22
     }
   ],
   "days": [
@@ -1932,8 +1932,8 @@
     },
     {
       "date": "2027-01-02",
-      "count": 0,
-      "level": 0
+      "count": 22,
+      "level": 1
     }
   ]
 }
